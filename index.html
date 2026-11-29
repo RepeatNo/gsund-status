@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gsund Status</title>
+<style>
+:root{--bg:#fff;--fg:#1c1c1e;--acc:#2e7d32;--line:#e5e7eb}
+@media (prefers-color-scheme:dark){:root{--bg:#111;--fg:#f2f2f2;--acc:#7bd88f;--line:#2a2a2a}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 -apple-system,system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:28px;margin:0 0 4px}h2{font-size:20px;margin:32px 0 8px;color:var(--acc)}
+h3{font-size:16px;margin:20px 0 4px}p{margin:8px 0}ul{margin:4px 0 8px;padding-left:20px}
+a{color:var(--acc)}hr{border:0;border-top:1px solid var(--line);margin:32px 0 16px}
+</style>
+</head>
+<body>
+<main id="m">Lädt …</main>
+<script>
+const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+const inl=s=>esc(s).replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>").replace(/\[(.+?)\]\((.+?)\)/g,'<a href="$2">$1</a>');
+function render(t){let h="",ul=false;
+for(const l of t.split("\n")){
+if(ul&&!l.startsWith("- ")){h+="</ul>";ul=false}
+if(l.startsWith("- ")){if(!ul){h+="<ul>";ul=true}h+="<li>"+inl(l.slice(2))+"</li>"}
+else if(l.startsWith("### "))h+="<h3>"+inl(l.slice(4))+"</h3>";
+else if(l.startsWith("## "))h+="<h2>"+inl(l.slice(3))+"</h2>";
+else if(l.startsWith("# "))h+="<h1>"+inl(l.slice(2))+"</h1>";
+else if(l==="---")h+="<hr>";
+else if(l.trim())h+="<p>"+inl(l)+"</p>"}
+return h+(ul?"</ul>":"")}
+fetch("STATUS.md",{cache:"no-cache"}).then(r=>r.ok?r.text():Promise.reject()).then(t=>{document.getElementById("m").innerHTML=render(t)}).catch(()=>{document.getElementById("m").innerHTML='<p>Status nicht ladbar. <a href="STATUS.md">STATUS.md</a></p>'});
+</script>
+</body>
+</html>
