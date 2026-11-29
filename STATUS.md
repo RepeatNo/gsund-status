@@ -19,7 +19,18 @@ Stand: 29. November 2026 · Aktuelle Testversion: **3.10** (iPhone über TestFli
 ## Changelog
 
 ### 3.10 · 29. November 2026
-- Kleine Verbesserungen und Fehlerbehebungen.
+**Neu**
+- Konto sichern und nach einer Neuinstallation wiederherstellen, ohne Passwort.
+- Essen-Statistik-Widgets, Live-Aktivität und Hunger-Brücke.
+- Lebenszeichen mit Link teilen.
+- „Heute wichtig“ auf der Heute-Seite.
+- Erste Teile von Kalender & Gewohnheiten.
+- Beta-Modus: Essen direkt aus der Mitteilung, Abhak-Widget.
+
+**Behoben**
+- Suche im ＋ funktioniert.
+- Spiele behalten den Stand beim Drehen (Android).
+- Doomscroll-Pause und ein Absturz beim Credits-Schalter.
 
 ### 3.6 · 24. November 2026
 **Neu**
