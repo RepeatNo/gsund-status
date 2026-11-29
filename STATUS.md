@@ -6,7 +6,7 @@ Stand: 29. November 2026 · Aktuelle Testversion: **3.10** (iPhone über TestFli
 
 - **Essen & Trinken neu:** Dreifach-Ring, „Du isst gerade“, goldenes Fasten, Mahlzeit in zwei Schritten, Plan und Verlauf.
 - **Ziel-Onboarding mit Tour:** Ziel, Warum und Datum festlegen, danach ein passender Plan.
-- **Bildschirmzeit:** Freischalten je App, Laden in kleinen Schritten, Doomscroll-Gruppen, Strafe bei ungesundem Essen.
+- **Bildschirmzeit:** Doomscroll-Gruppen, Strafe bei ungesundem Essen, Laden in kleinen Schritten.
 - **Kalender & Gewohnheiten:** eine Seite für Termine und Routinen.
 - **To-dos nach Tagesteil:** Morgen, Mittag, Abend.
 - **Ausfallsicherheit:** Die App läuft auch weiter, wenn der Server gerade nicht erreichbar ist.
@@ -24,13 +24,13 @@ Stand: 29. November 2026 · Aktuelle Testversion: **3.10** (iPhone über TestFli
 - Essen-Statistik-Widgets, Live-Aktivität und Hunger-Brücke.
 - Lebenszeichen mit Link teilen.
 - „Heute wichtig“ auf der Heute-Seite.
-- Erste Teile von Kalender & Gewohnheiten.
+- Bildschirmzeit: Apps einzeln für heute freischalten, Tagesbudget je Wochentag, Laden und Entladen mit ＋/− sofort.
 - Beta-Modus: Essen direkt aus der Mitteilung, Abhak-Widget.
 
 **Behoben**
 - Suche im ＋ funktioniert.
 - Spiele behalten den Stand beim Drehen (Android).
-- Doomscroll-Pause und ein Absturz beim Credits-Schalter.
+- Doomscroll-Pause zählt auf dem iPhone wie das Zeitlimit.
 
 ### 3.6 · 24. November 2026
 **Neu**
